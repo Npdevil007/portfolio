@@ -1344,3 +1344,15 @@ font-weight:600;
         white-space:nowrap;
     }
 }
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("images/winter-sakura.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: -1;
+}
