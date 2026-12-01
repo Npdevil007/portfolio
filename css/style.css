@@ -1362,3 +1362,25 @@ body::before {
 
     opacity: 0.5;
 }
+/* Winter Sakura Animated Background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background-image: url("../images/winter-sakura.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    opacity: 0.5;
+}
+
+/* Keep website content above the background */
+body > * {
+    position: relative;
+    z-index: 1;
+}
