@@ -16,7 +16,7 @@ const PROJECTS = [
     title: "Our 3D Museum",
     description: "Create a 3D museum gift with photos, short clips, and a personal note. Share a link so loved ones can explore it as Kai or Mira.",
     tags: ["JavaScript", "Three.js", "3D", "WebGL", "Interactive"],
-    image: "",
+    image: "images/museum-welcome.jpg",
     link: "https://github.com/Npdevil007/our-3d-museum-source",
     linkText: "View on GitHub →",
     featured: true
